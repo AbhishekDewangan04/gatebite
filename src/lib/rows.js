@@ -1,0 +1,1 @@
+export const rows = (result) => (Array.isArray(result) ? result : result?.items || []);

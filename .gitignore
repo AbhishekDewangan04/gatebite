@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+node_modules
+*.local
+dist
+.tanstack
+src/routeTree.gen.ts
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?

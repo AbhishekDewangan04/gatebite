@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 33 69% 91%;
+    --foreground: 128 41% 13%;
+    --card: 36 88% 95%;
+    --card-foreground: 128 41% 13%;
+    --popover: 36 88% 95%;
+    --popover-foreground: 128 41% 13%;
+    --primary: 2 100% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 88% 95%;
+    --secondary-foreground: 128 41% 13%;
+    --muted: 34 60% 88%;
+    --muted-foreground: 100 8% 35%;
+    --accent: 73 76% 56%;
+    --accent-foreground: 128 41% 13%;
+    --destructive: 2 100% 44%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 32 60% 78%;
+    --input: 32 60% 78%;
+    --ring: 2 100% 44%;
+    --radius: 0.85rem;
+    --chart-1: 2 100% 44%;
+    --chart-2: 73 76% 56%;
+    --chart-3: 128 41% 13%;
+    --chart-4: 32 60% 78%;
+    --chart-5: 100 8% 35%;
+    --font-heading: 'Anton', 'Arial Narrow', Impact, sans-serif;
+    --font-body: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Anton', 'Arial Narrow', Impact, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 36 88% 95%;
+    --sidebar-foreground: 128 41% 13%;
+    --sidebar-primary: 2 100% 44%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 34 60% 88%;
+    --sidebar-accent-foreground: 128 41% 13%;
+    --sidebar-border: 32 60% 78%;
+    --sidebar-ring: 2 100% 44%;
+
+    --paper: 33 69% 91%;
+    --panel: 36 88% 95%;
+    --ink: 128 41% 13%;
+    --ink-soft: 100 8% 35%;
+    --hairline: 32 60% 78%;
+    --flag: 2 100% 44%;
+    --charge: 73 76% 56%;
+    --charge-ink: 128 41% 13%;
+    --action: 2 100% 44%;
+  }
+
+  .dark {
+    --background: 8 25% 6%;
+    --foreground: 33 71% 91%;
+    --card: 6 20% 10%;
+    --card-foreground: 33 71% 91%;
+    --popover: 6 20% 10%;
+    --popover-foreground: 33 71% 91%;
+    --primary: 2 100% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 8 16% 14%;
+    --secondary-foreground: 33 69% 91%;
+    --muted: 8 16% 14%;
+    --muted-foreground: 34 20% 68%;
+    --accent: 73 76% 56%;
+    --accent-foreground: 128 41% 13%;
+    --destructive: 2 100% 44%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 8 19% 19%;
+    --input: 8 19% 19%;
+    --ring: 73 76% 56%;
+    --chart-1: 2 100% 44%;
+    --chart-2: 73 76% 56%;
+    --chart-3: 33 69% 91%;
+    --chart-4: 8 19% 19%;
+    --chart-5: 34 20% 68%;
+    --sidebar-background: 8 20% 10%;
+    --sidebar-foreground: 33 69% 91%;
+    --sidebar-primary: 2 100% 44%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 8 16% 14%;
+    --sidebar-accent-foreground: 33 69% 91%;
+    --sidebar-border: 8 19% 19%;
+    --sidebar-ring: 73 76% 56%;
+
+    --paper: 8 25% 6%;
+    --panel: 6 20% 10%;
+    --ink: 33 71% 91%;
+    --ink-soft: 34 20% 68%;
+    --hairline: 8 19% 19%;
+    --flag: 2 100% 44%;
+    --charge: 73 76% 56%;
+    --charge-ink: 128 41% 13%;
+    --action: 73 76% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper text-ink font-body antialiased;
+  }
+
+  ::selection {
+    @apply bg-charge text-charge-ink;
+  }
+}
