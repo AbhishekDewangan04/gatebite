@@ -1,6 +1,7 @@
 import { fileURLToPath, URL } from "node:url";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import react from "@vitejs/plugin-react";
+import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 
 const COOP_HEADER = "same-origin-allow-popups";
@@ -40,5 +41,6 @@ export default defineConfig({
     coopPlugin(),
     tanstackStart({ srcDirectory: "src" }),
     react(),
+    nitro({ preset: "vercel" }),
   ],
 });

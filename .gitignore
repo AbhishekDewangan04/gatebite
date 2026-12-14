@@ -7,6 +7,9 @@ node_modules
 *.local
 dist
 .tanstack
+.nitro
+.output
+.vercel
 src/routeTree.gen.ts
 .vscode/*
 !.vscode/extensions.json
